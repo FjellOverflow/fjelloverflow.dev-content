@@ -5,7 +5,6 @@ startDate: 2023-08-26
 tags:
   - docker
   - linux
-  - ansible
   - devops
 previewImage: '../assets/projects/fjellheimen.png'
 ---

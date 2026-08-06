@@ -38,7 +38,8 @@
             "title": "NixOS",
             "icon": "simple-icons--nixos",
             "highlightColor": "#5277C3",
-            "description": "A Linux distro with fully declarative, reproducible system config. While still learning its basics, I've already become a big fan and started daily-driving it."
+            "description": "A Linux distro with fully declarative, reproducible system config. While still learning its basics, I've already become a big fan and started daily-driving it.",
+            "tag": "nixos"
         }
     ]
 }
