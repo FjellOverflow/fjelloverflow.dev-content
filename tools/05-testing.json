@@ -31,12 +31,6 @@
       "icon": "simple-icons--lighthouse",
       "highlightColor": "#F44B21",
       "description": "Google's web quality auditing tool. I tend to spend quite a while in the Lighthouse panel, trying to improve the performance and accessibility of my web apps."
-    },
-    {
-      "title": "ESLint",
-      "icon": "simple-icons--eslint",
-      "highlightColor": "#4B32C3",
-      "description": "A pluggable linter for JavaScript and TypeScript. While I've been experimenting with newer alternatives, I still rely on ESLint and its many plugins to keep code quality high in enterprise-scale applications."
     }
   ]
 }
