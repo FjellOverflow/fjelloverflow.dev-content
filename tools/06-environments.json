@@ -15,10 +15,10 @@
       "description": "A terminal multiplexer for splits and persistent sessions. I struggle to understand how I could ever administer my server without it."
     },
     {
-      "title": "zsh",
-      "icon": "simple-icons--zsh",
-      "highlightColor": "#F15A24",
-      "description": "A highly customizable Unix shell. My default shell on all systems."
+      "title": "fish",
+      "icon": "simple-icons--fishshell",
+      "highlightColor": "#34C534",
+      "description": "A user-friendly Unix shell with autosuggestions and sane defaults out of the box. My default shell on all systems."
     },
     {
       "title": "Debian",

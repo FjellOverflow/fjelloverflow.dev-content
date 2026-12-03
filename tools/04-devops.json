@@ -17,6 +17,12 @@
       "tag": "ansible"
     },
     {
+      "title": "OpenTofu",
+      "icon": "simple-icons--opentofu",
+      "highlightColor": "#FFDA18",
+      "description": "Infrastructure as Code tool. I started to use it for creating new cloud infrastructure, and it's been such a good experience that we will now import all existing infrastructre into OpenTofu."
+    },
+    {
       "title": "Traefik",
       "icon": "simple-icons--traefikproxy",
       "highlightColor": "#24A1C1",
@@ -33,12 +39,6 @@
       "icon": "simple-icons--githubactions",
       "highlightColor": "#2088FF",
       "description": "GitHub's built-in CI/CD automation. Pretty much every single one of my private projects uses GitHub Actions for some combination of integration checks, building, and deploying."
-    },
-    {
-      "title": "Pipelines",
-      "icon": "simple-icons--bitbucket",
-      "highlightColor": "#0052CC",
-      "description": "Atlassian's Bitbucket CI/CD system. I've maintained my fair share of Bitbucket pipelines in previous positions."
     }
   ]
 }

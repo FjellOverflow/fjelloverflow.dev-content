@@ -15,10 +15,16 @@
       "description": "Component and end-to-end browser testing framework. Where it fits, I like backing a project with a suite of meaningful tests covering the critical user flows."
     },
     {
-      "title": "Postman",
-      "icon": "simple-icons--postman",
-      "highlightColor": "#FF6C37",
-      "description": "An API development and testing client. Even though I keep eyeing alternatives, it's still my go-to for poking at APIs."
+      "title": "Playwright",
+      "icon": "simple-icons--playwright",
+      "highlightColor": "#2EAD33",
+      "description": "End-to-end browser testing framework. I use it for interaction tests and visual regression tests, comparing screenshots across viewports and color modes."
+    },
+    {
+      "title": "Bruno",
+      "icon": "simple-icons--bruno",
+      "highlightColor": "#F4AA41",
+      "description": "An open-source, offline-first API client. Collections live as plain files in the repository, which makes it my go-to for poking at APIs."
     },
     {
       "title": "Lighthouse",
