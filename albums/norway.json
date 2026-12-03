@@ -1,285 +1,285 @@
 {
-    "title": "Norway",
-    "description": "<p>The many great views of Norway.</p>",
-    "previewImage": {
-        "src": "../assets/albums/norway/norway-065.jpg"
+  "title": "Norway",
+  "description": "<p>The many great views of Norway.</p>",
+  "previewImage": {
+    "src": "../assets/albums/norway/norway-065.jpg"
+  },
+  "photos": [
+    {
+      "description": "Sverd i fjell, Stavanger, Norway. April 2026.",
+      "src": "../assets/albums/norway/norway-069.jpg"
     },
-    "photos": [
-        {
-            "description": "Sverd i fjell, Stavanger, Norway. April 2026.",
-            "src": "../assets/albums/norway/norway-069.jpg"
-        },
-        {
-            "description": "Bore strand, Kleppe, Norway. March 2026.",
-            "src": "../assets/albums/norway/norway-068.jpg"
-        },
-        {
-            "description": "Bore strand, Kleppe, Norway. March 2026.",
-            "src": "../assets/albums/norway/norway-067.jpg"
-        },
-        {
-            "description": "Stavanger, Norway. January 2026.",
-            "src": "../assets/albums/norway/norway-066.jpg"
-        },
-        {
-            "description": "Preikestolen, Stavanger, Norway. July 2024.",
-            "src": "../assets/albums/norway/norway-065.jpg"
-        },
-        {
-            "description": "Preikestolen, Stavanger, Norway. July 2024.",
-            "src": "../assets/albums/norway/norway-064.jpg"
-        },
-        {
-            "description": "Nigardsbreen, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-063.jpg"
-        },
-        {
-            "description": "Nigardsbreen, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-062.jpg"
-        },
-        {
-            "description": "Nigardsbreen, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-061.jpg"
-        },
-        {
-            "description": "Nigardsbreen, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-060.jpg"
-        },
-        {
-            "description": "Nigardsbreen, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-059.jpg"
-        },
-        {
-            "description": "Nigardsbreen, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-058.jpg"
-        },
-        {
-            "description": "Vestkapp, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-057.jpg"
-        },
-        {
-            "description": "Vestkapp, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-056.jpg"
-        },
-        {
-            "description": "Vestkapp, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-055.jpg"
-        },
-        {
-            "description": "Trollstigen, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-054.jpg"
-        },
-        {
-            "description": "Lovatnet, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-053.jpg"
-        },
-        {
-            "description": "Lovatnet, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-052.jpg"
-        },
-        {
-            "description": "Lovatnet, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-051.jpg"
-        },
-        {
-            "description": "Geirangerfjord, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-050.jpg"
-        },
-        {
-            "description": "Geirangerfjord, Norway. July 2023.",
-            "src": "../assets/albums/norway/norway-049.jpg"
-        },
-        {
-            "description": "Sognefjord, Norway. April 2023.",
-            "src": "../assets/albums/norway/norway-048.jpg"
-        },
-        {
-            "description": "Sognefjord, Norway. April 2023.",
-            "src": "../assets/albums/norway/norway-047.jpg"
-        },
-        {
-            "description": "Sognefjord, Norway. April 2023.",
-            "src": "../assets/albums/norway/norway-046.jpg"
-        },
-        {
-            "description": "Myrkdalen, Norway. April 2023.",
-            "src": "../assets/albums/norway/norway-045.jpg"
-        },
-        {
-            "description": "Myrkdalen, Norway. April 2023.",
-            "src": "../assets/albums/norway/norway-044.jpg"
-        },
-        {
-            "description": "Myrkdalen, Norway. April 2023.",
-            "src": "../assets/albums/norway/norway-043.jpg"
-        },
-        {
-            "description": "Myrkdalen, Norway. April 2023.",
-            "src": "../assets/albums/norway/norway-042.jpg"
-        },
-        {
-            "description": "Ulriken, Bergen, Norway. September 2022.",
-            "src": "../assets/albums/norway/norway-041.jpg"
-        },
-        {
-            "description": "Ulriken, Bergen, Norway. September 2022.",
-            "src": "../assets/albums/norway/norway-040.jpg"
-        },
-        {
-            "description": "Ulriken, Bergen, Norway. September 2022.",
-            "src": "../assets/albums/norway/norway-039.jpg"
-        },
-        {
-            "description": "Ryten, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-038.jpg"
-        },
-        {
-            "description": "Ryten, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-037.jpg"
-        },
-        {
-            "description": "Ryten, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-036.jpg"
-        },
-        {
-            "description": "Ryten, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-035.jpg"
-        },
-        {
-            "description": "Brunstranda & Nusfjord, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-034.jpg"
-        },
-        {
-            "description": "Brunstranda & Nusfjord, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-033.jpg"
-        },
-        {
-            "description": "Brunstranda & Nusfjord, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-032.jpg"
-        },
-        {
-            "description": "Brunstranda & Nusfjord, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-031.jpg"
-        },
-        {
-            "description": "Reinebringen, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-030.jpg"
-        },
-        {
-            "description": "Ramberg, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-029.jpg"
-        },
-        {
-            "description": "Ramberg, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-028.jpg"
-        },
-        {
-            "description": "Ramberg, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-027.jpg"
-        },
-        {
-            "description": "Haukland, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-026.jpg"
-        },
-        {
-            "description": "Haukland, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-025.jpg"
-        },
-        {
-            "description": "Haukland, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-024.jpg"
-        },
-        {
-            "description": "Haukland, Lofoten, Norway. July 2022.",
-            "src": "../assets/albums/norway/norway-023.jpg"
-        },
-        {
-            "description": "Langafjelltjørna, Askøy, Norway. April 2022.",
-            "src": "../assets/albums/norway/norway-022.jpg"
-        },
-        {
-            "description": "Langafjelltjørna, Askøy, Norway. April 2022.",
-            "src": "../assets/albums/norway/norway-021.jpg"
-        },
-        {
-            "description": "Låtefossen, Hardanger, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-020.jpg"
-        },
-        {
-            "description": "Låtefossen, Hardanger, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-019.jpg"
-        },
-        {
-            "description": "Bondhusvatnet, Hardanger, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-018.jpg"
-        },
-        {
-            "description": "Bondhusvatnet, Hardanger, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-017.jpg"
-        },
-        {
-            "description": "Bondhusvatnet, Hardanger, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-016.jpg"
-        },
-        {
-            "description": "Hardangerfjord, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-015.jpg"
-        },
-        {
-            "description": "Hardangerfjord, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-014.jpg"
-        },
-        {
-            "description": "Hardangerfjord, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-013.jpg"
-        },
-        {
-            "description": "Hardangerfjord, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-012.jpg"
-        },
-        {
-            "description": "Folgefonna glacier, Hardanger, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-011.jpg"
-        },
-        {
-            "description": "Folgefonna glacier, Hardanger, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-010.jpg"
-        },
-        {
-            "description": "Folgefonna glacier, Hardanger, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-009.jpg"
-        },
-        {
-            "description": "Folgefonna glacier, Hardanger, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-008.jpg"
-        },
-        {
-            "description": "Ørdalsfossen, Hardangerfjord, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-007.jpg"
-        },
-        {
-            "description": "Ørdalsfossen, Hardangerfjord, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-006.jpg"
-        },
-        {
-            "description": "Ørdalsfossen, Hardangerfjord, Norway. April 2022",
-            "src": "../assets/albums/norway/norway-005.jpg"
-        },
-        {
-            "description": "Hardangerfjord, Norway. September 2021.",
-            "src": "../assets/albums/norway/norway-004.jpg"
-        },
-        {
-            "description": "Hardangerfjord, Norway. September 2021.",
-            "src": "../assets/albums/norway/norway-003.jpg"
-        },
-        {
-            "description": "Hardangerfjord, Norway. September 2021.",
-            "src": "../assets/albums/norway/norway-002.jpg"
-        },
-        {
-            "description": "Hardangerfjord, Norway. September 2021.",
-            "src": "../assets/albums/norway/norway-001.jpg"
-        }
-    ]
+    {
+      "description": "Bore strand, Kleppe, Norway. March 2026.",
+      "src": "../assets/albums/norway/norway-068.jpg"
+    },
+    {
+      "description": "Bore strand, Kleppe, Norway. March 2026.",
+      "src": "../assets/albums/norway/norway-067.jpg"
+    },
+    {
+      "description": "Stavanger, Norway. January 2026.",
+      "src": "../assets/albums/norway/norway-066.jpg"
+    },
+    {
+      "description": "Preikestolen, Stavanger, Norway. July 2024.",
+      "src": "../assets/albums/norway/norway-065.jpg"
+    },
+    {
+      "description": "Preikestolen, Stavanger, Norway. July 2024.",
+      "src": "../assets/albums/norway/norway-064.jpg"
+    },
+    {
+      "description": "Nigardsbreen, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-063.jpg"
+    },
+    {
+      "description": "Nigardsbreen, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-062.jpg"
+    },
+    {
+      "description": "Nigardsbreen, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-061.jpg"
+    },
+    {
+      "description": "Nigardsbreen, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-060.jpg"
+    },
+    {
+      "description": "Nigardsbreen, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-059.jpg"
+    },
+    {
+      "description": "Nigardsbreen, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-058.jpg"
+    },
+    {
+      "description": "Vestkapp, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-057.jpg"
+    },
+    {
+      "description": "Vestkapp, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-056.jpg"
+    },
+    {
+      "description": "Vestkapp, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-055.jpg"
+    },
+    {
+      "description": "Trollstigen, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-054.jpg"
+    },
+    {
+      "description": "Lovatnet, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-053.jpg"
+    },
+    {
+      "description": "Lovatnet, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-052.jpg"
+    },
+    {
+      "description": "Lovatnet, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-051.jpg"
+    },
+    {
+      "description": "Geirangerfjord, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-050.jpg"
+    },
+    {
+      "description": "Geirangerfjord, Norway. July 2023.",
+      "src": "../assets/albums/norway/norway-049.jpg"
+    },
+    {
+      "description": "Sognefjord, Norway. April 2023.",
+      "src": "../assets/albums/norway/norway-048.jpg"
+    },
+    {
+      "description": "Sognefjord, Norway. April 2023.",
+      "src": "../assets/albums/norway/norway-047.jpg"
+    },
+    {
+      "description": "Sognefjord, Norway. April 2023.",
+      "src": "../assets/albums/norway/norway-046.jpg"
+    },
+    {
+      "description": "Myrkdalen, Norway. April 2023.",
+      "src": "../assets/albums/norway/norway-045.jpg"
+    },
+    {
+      "description": "Myrkdalen, Norway. April 2023.",
+      "src": "../assets/albums/norway/norway-044.jpg"
+    },
+    {
+      "description": "Myrkdalen, Norway. April 2023.",
+      "src": "../assets/albums/norway/norway-043.jpg"
+    },
+    {
+      "description": "Myrkdalen, Norway. April 2023.",
+      "src": "../assets/albums/norway/norway-042.jpg"
+    },
+    {
+      "description": "Ulriken, Bergen, Norway. September 2022.",
+      "src": "../assets/albums/norway/norway-041.jpg"
+    },
+    {
+      "description": "Ulriken, Bergen, Norway. September 2022.",
+      "src": "../assets/albums/norway/norway-040.jpg"
+    },
+    {
+      "description": "Ulriken, Bergen, Norway. September 2022.",
+      "src": "../assets/albums/norway/norway-039.jpg"
+    },
+    {
+      "description": "Ryten, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-038.jpg"
+    },
+    {
+      "description": "Ryten, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-037.jpg"
+    },
+    {
+      "description": "Ryten, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-036.jpg"
+    },
+    {
+      "description": "Ryten, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-035.jpg"
+    },
+    {
+      "description": "Brunstranda & Nusfjord, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-034.jpg"
+    },
+    {
+      "description": "Brunstranda & Nusfjord, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-033.jpg"
+    },
+    {
+      "description": "Brunstranda & Nusfjord, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-032.jpg"
+    },
+    {
+      "description": "Brunstranda & Nusfjord, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-031.jpg"
+    },
+    {
+      "description": "Reinebringen, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-030.jpg"
+    },
+    {
+      "description": "Ramberg, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-029.jpg"
+    },
+    {
+      "description": "Ramberg, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-028.jpg"
+    },
+    {
+      "description": "Ramberg, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-027.jpg"
+    },
+    {
+      "description": "Haukland, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-026.jpg"
+    },
+    {
+      "description": "Haukland, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-025.jpg"
+    },
+    {
+      "description": "Haukland, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-024.jpg"
+    },
+    {
+      "description": "Haukland, Lofoten, Norway. July 2022.",
+      "src": "../assets/albums/norway/norway-023.jpg"
+    },
+    {
+      "description": "Langafjelltjørna, Askøy, Norway. April 2022.",
+      "src": "../assets/albums/norway/norway-022.jpg"
+    },
+    {
+      "description": "Langafjelltjørna, Askøy, Norway. April 2022.",
+      "src": "../assets/albums/norway/norway-021.jpg"
+    },
+    {
+      "description": "Låtefossen, Hardanger, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-020.jpg"
+    },
+    {
+      "description": "Låtefossen, Hardanger, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-019.jpg"
+    },
+    {
+      "description": "Bondhusvatnet, Hardanger, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-018.jpg"
+    },
+    {
+      "description": "Bondhusvatnet, Hardanger, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-017.jpg"
+    },
+    {
+      "description": "Bondhusvatnet, Hardanger, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-016.jpg"
+    },
+    {
+      "description": "Hardangerfjord, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-015.jpg"
+    },
+    {
+      "description": "Hardangerfjord, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-014.jpg"
+    },
+    {
+      "description": "Hardangerfjord, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-013.jpg"
+    },
+    {
+      "description": "Hardangerfjord, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-012.jpg"
+    },
+    {
+      "description": "Folgefonna glacier, Hardanger, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-011.jpg"
+    },
+    {
+      "description": "Folgefonna glacier, Hardanger, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-010.jpg"
+    },
+    {
+      "description": "Folgefonna glacier, Hardanger, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-009.jpg"
+    },
+    {
+      "description": "Folgefonna glacier, Hardanger, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-008.jpg"
+    },
+    {
+      "description": "Ørdalsfossen, Hardangerfjord, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-007.jpg"
+    },
+    {
+      "description": "Ørdalsfossen, Hardangerfjord, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-006.jpg"
+    },
+    {
+      "description": "Ørdalsfossen, Hardangerfjord, Norway. April 2022",
+      "src": "../assets/albums/norway/norway-005.jpg"
+    },
+    {
+      "description": "Hardangerfjord, Norway. September 2021.",
+      "src": "../assets/albums/norway/norway-004.jpg"
+    },
+    {
+      "description": "Hardangerfjord, Norway. September 2021.",
+      "src": "../assets/albums/norway/norway-003.jpg"
+    },
+    {
+      "description": "Hardangerfjord, Norway. September 2021.",
+      "src": "../assets/albums/norway/norway-002.jpg"
+    },
+    {
+      "description": "Hardangerfjord, Norway. September 2021.",
+      "src": "../assets/albums/norway/norway-001.jpg"
+    }
+  ]
 }

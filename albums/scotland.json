@@ -1,33 +1,33 @@
 {
-    "title": "Scotland",
-    "description": "<p>Hiking in Scotland.</p>",
-    "previewImage": {
-        "src": "../assets/albums/scotland/scotland-006.jpg"
+  "title": "Scotland",
+  "description": "<p>Hiking in Scotland.</p>",
+  "previewImage": {
+    "src": "../assets/albums/scotland/scotland-006.jpg"
+  },
+  "photos": [
+    {
+      "description": "Old Man of Storr, Scotland. August 2024.",
+      "src": "../assets/albums/scotland/scotland-006.jpg"
     },
-    "photos": [
-        {
-            "description": "Old Man of Storr, Scotland. August 2024.",
-            "src": "../assets/albums/scotland/scotland-006.jpg"
-        },
-        {
-            "description": "Old Man of Storr, Scotland. August 2024.",
-            "src": "../assets/albums/scotland/scotland-005.jpg"
-        },
-        {
-            "description": "Quiraing, Scotland. August 2024.",
-            "src": "../assets/albums/scotland/scotland-004.jpg"
-        },
-        {
-            "description": "Quiraing, Scotland. August 2024.",
-            "src": "../assets/albums/scotland/scotland-003.jpg"
-        },
-        {
-            "description": "Quiraing, Scotland. August 2024.",
-            "src": "../assets/albums/scotland/scotland-002.jpg"
-        },
-        {
-            "description": "Quiraing, Scotland. August 2024.",
-            "src": "../assets/albums/scotland/scotland-001.jpg"
-        }
-    ]
+    {
+      "description": "Old Man of Storr, Scotland. August 2024.",
+      "src": "../assets/albums/scotland/scotland-005.jpg"
+    },
+    {
+      "description": "Quiraing, Scotland. August 2024.",
+      "src": "../assets/albums/scotland/scotland-004.jpg"
+    },
+    {
+      "description": "Quiraing, Scotland. August 2024.",
+      "src": "../assets/albums/scotland/scotland-003.jpg"
+    },
+    {
+      "description": "Quiraing, Scotland. August 2024.",
+      "src": "../assets/albums/scotland/scotland-002.jpg"
+    },
+    {
+      "description": "Quiraing, Scotland. August 2024.",
+      "src": "../assets/albums/scotland/scotland-001.jpg"
+    }
+  ]
 }
